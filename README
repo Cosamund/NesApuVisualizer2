@@ -1,0 +1,7 @@
+# 添加JUCE子模块
+git submodule add https://github.com/juce-framework/JUCE.git JUCE
+git submodule update --init --recursive
+
+# VS2026 x64
+cmake -B build -G "Visual Studio 18 2026" -A x64
+cmake --build build --config Release
